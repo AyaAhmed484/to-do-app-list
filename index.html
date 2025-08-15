@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <!-- FontAwesome Link -->
+    <link rel="stylesheet" href="all.min.css">
+    <!-- file style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h2 class="welcome">Welcome! </h2>
+    <form>
+        <input type="text" placeholder="Add task..." id="task" class="task">
+        <button type="submit" id="submit" class="btn">Add to List</button>
+
+        <div class="content">
+            <h3 class="tasks">Tasks</h3>
+            <div class="boxes">
+                <div class="box">
+                    <h5>-Not Started</h5>
+                    <ul id="notStarted">
+                        
+                    </ul>
+                </div>
+
+                <div class="box">
+                    <h5>In Progress...</h5>
+                    <ul id="inProgress">
+                        
+                    </ul>
+                </div>
+
+                <div class="box">
+                    <h5>Done!</h5>
+                    <ul id="done">
+                        
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </form>
+
+
+    <!-- Animation  confetti-->
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+
+    <script src="main.js"></script>
+</body>
+</html>

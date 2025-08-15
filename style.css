@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 10px;
+}
+
+.welcome {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 50px;
+    padding-top: 20px;
+    color: rgb(3, 85, 122);
+}
+.task {
+    padding: 20px;
+    font-size: 25px;
+    width: 750px;
+    /* margin-right: 40px; */
+    margin-bottom: 30px;
+}
+.btn  {
+    border: none;
+    outline: none;
+    padding: 18px 40px;
+    background-color: cornflowerblue;
+    border-radius: 15px;
+    font-size: 30px;
+}
+.btn:hover {
+    background-color: rgb(55, 96, 172);
+    transition: 0.4s;
+    color: white;
+}
+.content .tasks {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 30px;
+    background-color: rgba(4, 107, 155, 0.767);
+    padding: 15px;
+    color: white;
+}
+.boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+}
+@media (max-width: 767px) {
+    .boxes {
+        flex-direction: column;
+    }
+    .boxes .box {
+        margin-bottom: 40px;
+        
+    }
+    .tasks {
+        width: fit-content;
+    }
+    .btn {
+        display: flex;
+        justify-content: center;
+        /* margin: auto; */
+        margin-bottom: 50px;
+    }
+    .task {
+        width: fit-content;
+    }
+}
+.boxes .box {
+    width: 310px;
+    height: 300px;
+    padding: 18px;
+    background-color: rgb(204, 221, 236);
+    /* margin-right: 40px; */
+    overflow: auto;
+}
+.boxes .box h5 {
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 10px;
+}
+.boxes .box li {
+    padding: 10px;
+    font-size: 18px;
+    margin-bottom: 9px;
+    box-shadow: 3px 3px 3px rgb(102, 102, 233);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+li button {
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+ul li i {
+    color: rgb(3, 85, 122);
+    margin-left: 5px;
+    font-size: 15px;
+}
+
+/* .edit, .delete {
+    display: inline-block;
+} */
+
+#inProgress .edit, 
+#inProgress .delete,
+#done .edit,
+#done .delete {
+    display: none;
+}
